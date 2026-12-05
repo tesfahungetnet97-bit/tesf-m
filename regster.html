@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student Registration System</title>
+    <link rel="stylesheet" href="regster.css">
+</head>
+<body>
+    <div class="container">
+   <h1> student Registration</h1> 
+   <p>our Registration student list below</p>
+   <form id="studentForm">
+    fullName:<input type="text" id="fullName" placeholder="fullName" required>
+studentId:<input type="text" id="studentId" placeholder="studentId" required>
+email:<input type="email" id="emailAdress" placeholder="email" required><br>
+phonenumber:<input type="text" id="phone" placeholder="phonenumber" required>
+<select  id="department">
+   department: <option value="">department</option>
+   <option value="computer science">computer science </option>
+   <option value="Software">Software</option>
+   <option value="information Technology">information Technology</option>
+</select>
+<button type="submit">Register</button>
+   </form>
+   <div class="table-container">
+  <p id="message"></p>
+    <h2>Registered Students</h2>
+    <table id="normal">
+        <thead>
+            <tr>
+        <th>Name</th>
+        <th>studentId</th>
+        <th>email</th>
+        <th>phone</th>
+        <th>department</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody id="studentList"></tbody>
+
+    </table>
+
+   </div>
+   </div>
+   <script src="regster.js"></script>
+</body>
+</html>
